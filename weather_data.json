@@ -55,7 +55,7 @@
     },
     "查帕卡": {
       "lat": 29,
-      "lon": 147.5
+      "lon": 147
     }
   },
   "currentStatus": {
@@ -67,213 +67,213 @@
         "time": "2026/11/11 下午2:00:00",
         "name": "查帕卡",
         "estLat": 29,
-        "estLon": 147.5,
-        "pressure": "1024 hPa",
-        "wind": "0.24 m/s",
+        "estLon": 147,
+        "pressure": "1026 hPa",
+        "wind": "1.1 m/s",
         "officialPos": "28.9N, 149.9E (975 hPa)"
       }
     ]
   },
   "radar5x5": {
     "查帕卡": {
-      "30.5_147": {
-        "temp": 21.06,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 3.91,
-        "windDeg": 117,
-        "rain": 0
-      },
-      "30.5_147.5": {
-        "temp": 21.34,
-        "pressure": 1025,
-        "weather": "多雲",
-        "windSpeed": 5.01,
-        "windDeg": 95,
-        "rain": 0
-      },
-      "30.5_148": {
-        "temp": 21.15,
-        "pressure": 1025,
-        "weather": "小雨",
-        "windSpeed": 7.87,
-        "windDeg": 83,
-        "rain": 0.13
-      },
-      "30.5_148.5": {
+      "30_146.5": {
         "temp": 21.25,
-        "pressure": 1025,
-        "weather": "陰，多雲",
-        "windSpeed": 9.22,
-        "windDeg": 73,
+        "pressure": 1026,
+        "weather": "晴",
+        "windSpeed": 4.47,
+        "windDeg": 109,
         "rain": 0
-      },
-      "30.5_149": {
-        "temp": 20.84,
-        "pressure": 1025,
-        "weather": "小雨",
-        "windSpeed": 9.9,
-        "windDeg": 64,
-        "rain": 0.25
       },
       "30_147": {
-        "temp": 21.06,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 2.8,
-        "windDeg": 115,
+        "temp": 21.52,
+        "pressure": 1026,
+        "weather": "晴",
+        "windSpeed": 7.32,
+        "windDeg": 92,
         "rain": 0
       },
       "30_147.5": {
-        "temp": 21.34,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 3.15,
-        "windDeg": 105,
-        "rain": 0
+        "temp": 21.66,
+        "pressure": 1026,
+        "weather": "小雨",
+        "windSpeed": 8.5,
+        "windDeg": 82,
+        "rain": 0.12
       },
       "30_148": {
-        "temp": 21.65,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 3.72,
-        "windDeg": 82,
-        "rain": 0
+        "temp": 21.56,
+        "pressure": 1026,
+        "weather": "小雨",
+        "windSpeed": 8.49,
+        "windDeg": 74,
+        "rain": 0.18
       },
       "30_148.5": {
-        "temp": 21.55,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 3.98,
-        "windDeg": 66,
-        "rain": 0
+        "temp": 21.37,
+        "pressure": 1026,
+        "weather": "小雨",
+        "windSpeed": 9.19,
+        "windDeg": 77,
+        "rain": 0.19
       },
-      "30_149": {
-        "temp": 21.55,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 3.46,
-        "windDeg": 58,
+      "29.5_146.5": {
+        "temp": 21.13,
+        "pressure": 1026,
+        "weather": "晴",
+        "windSpeed": 2.35,
+        "windDeg": 114,
         "rain": 0
       },
       "29.5_147": {
-        "temp": 21.26,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 0.93,
-        "windDeg": 131,
+        "temp": 21.82,
+        "pressure": 1026,
+        "weather": "晴",
+        "windSpeed": 1.24,
+        "windDeg": 45,
         "rain": 0
       },
       "29.5_147.5": {
-        "temp": 21.44,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 1.52,
-        "windDeg": 82,
+        "temp": 21.93,
+        "pressure": 1026,
+        "weather": "陰，多雲",
+        "windSpeed": 2.32,
+        "windDeg": 76,
         "rain": 0
       },
       "29.5_148": {
-        "temp": 21.64,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 2.11,
+        "temp": 21.85,
+        "pressure": 1026,
+        "weather": "陰，多雲",
+        "windSpeed": 3.15,
         "windDeg": 58,
         "rain": 0
       },
       "29.5_148.5": {
-        "temp": 21.85,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 2.59,
-        "windDeg": 43,
-        "rain": 0
+        "temp": 21.78,
+        "pressure": 1026,
+        "weather": "小雨",
+        "windSpeed": 4.43,
+        "windDeg": 63,
+        "rain": 0.13
       },
-      "29.5_149": {
-        "temp": 21.94,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 2.69,
-        "windDeg": 46,
+      "29_146.5": {
+        "temp": 21.18,
+        "pressure": 1026,
+        "weather": "晴",
+        "windSpeed": 1.1,
+        "windDeg": 25,
         "rain": 0
       },
       "29_147": {
-        "temp": 21.67,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 0.7,
-        "windDeg": 306,
+        "temp": 21.73,
+        "pressure": 1026,
+        "weather": "晴",
+        "windSpeed": 1.95,
+        "windDeg": 38,
         "rain": 0
       },
       "29_147.5": {
-        "temp": 22.15,
-        "pressure": 1024,
+        "temp": 22.07,
+        "pressure": 1026,
         "weather": "多雲",
-        "windSpeed": 0.48,
-        "windDeg": 299,
+        "windSpeed": 3.42,
+        "windDeg": 67,
         "rain": 0
       },
       "29_148": {
-        "temp": 22.26,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 1.29,
-        "windDeg": 30,
+        "temp": 22.2,
+        "pressure": 1025,
+        "weather": "陰，多雲",
+        "windSpeed": 3.89,
+        "windDeg": 72,
         "rain": 0
       },
       "29_148.5": {
-        "temp": 21.95,
-        "pressure": 1024,
-        "weather": "中雨",
-        "windSpeed": 1.95,
-        "windDeg": 53,
-        "rain": 1.32
-      },
-      "29_149": {
-        "temp": 22.24,
-        "pressure": 1024,
+        "temp": 22.19,
+        "pressure": 1025,
         "weather": "小雨",
-        "windSpeed": 3.99,
-        "windDeg": 80,
-        "rain": 0.16
+        "windSpeed": 4.28,
+        "windDeg": 79,
+        "rain": 0.13
+      },
+      "28.5_146.5": {
+        "temp": 21.73,
+        "pressure": 1026,
+        "weather": "多雲",
+        "windSpeed": 2.11,
+        "windDeg": 14,
+        "rain": 0
       },
       "28.5_147": {
-        "temp": 22.27,
-        "pressure": 1024,
+        "temp": 22.39,
+        "pressure": 1026,
         "weather": "陰，多雲",
-        "windSpeed": 0.24,
-        "windDeg": 351,
+        "windSpeed": 2.56,
+        "windDeg": 36,
         "rain": 0
       },
       "28.5_147.5": {
-        "temp": 22.35,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 1.02,
-        "windDeg": 95,
-        "rain": 0
+        "temp": 22.48,
+        "pressure": 1025,
+        "weather": "小雨",
+        "windSpeed": 3.01,
+        "windDeg": 51,
+        "rain": 0.12
       },
       "28.5_148": {
-        "temp": 22.55,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 2.91,
-        "windDeg": 104,
-        "rain": 0
+        "temp": 22.44,
+        "pressure": 1025,
+        "weather": "小雨",
+        "windSpeed": 2.14,
+        "windDeg": 84,
+        "rain": 0.18
       },
       "28.5_148.5": {
-        "temp": 22.65,
-        "pressure": 1024,
-        "weather": "多雲",
-        "windSpeed": 3.89,
-        "windDeg": 101,
+        "temp": 22.69,
+        "pressure": 1025,
+        "weather": "小雨",
+        "windSpeed": 3.49,
+        "windDeg": 98,
+        "rain": 0.13
+      },
+      "28_146.5": {
+        "temp": 22.06,
+        "pressure": 1025,
+        "weather": "陰，多雲",
+        "windSpeed": 3.7,
+        "windDeg": 35,
         "rain": 0
       },
-      "28.5_149": {
-        "temp": 22.45,
-        "pressure": 1023,
-        "weather": "晴，少雲",
-        "windSpeed": 4.08,
-        "windDeg": 97,
+      "28_147": {
+        "temp": 22.92,
+        "pressure": 1025,
+        "weather": "小雨",
+        "windSpeed": 2.88,
+        "windDeg": 28,
+        "rain": 0.26
+      },
+      "28_147.5": {
+        "temp": 22.97,
+        "pressure": 1025,
+        "weather": "多雲",
+        "windSpeed": 2.12,
+        "windDeg": 88,
+        "rain": 0
+      },
+      "28_148": {
+        "temp": 22.85,
+        "pressure": 1025,
+        "weather": "多雲",
+        "windSpeed": 2.94,
+        "windDeg": 94,
+        "rain": 0
+      },
+      "28_148.5": {
+        "temp": 22.87,
+        "pressure": 1025,
+        "weather": "多雲",
+        "windSpeed": 3.65,
+        "windDeg": 84,
         "rain": 0
       }
     }
